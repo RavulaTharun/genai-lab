@@ -58,7 +58,6 @@ genai-lab/
 │ └── log_pipeline.md
 │
 └── README.md
-
 ---
 
 ## Tech Stack and Tools
