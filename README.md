@@ -6,8 +6,6 @@ The goal is to gain deep practical expertise in **LLM frameworks, RAG pipelines,
 
 I’m currently exploring these topics step by step, starting with **LangChain**, **LangGraph**, and **RAG pipelines**, then moving towards **cloud deployment**, **DevOps integration**, and **real-time monitoring**.
 
----
-
 ## 📂 Folder Structure
 
 ```bash
@@ -52,7 +50,7 @@ genai-lab/
 │       │   └── log_pipeline.md
 │       └── README.md
 
----
+```
 
 ## Tech Stack and Tools
 
