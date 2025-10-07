@@ -8,56 +8,50 @@ I’m currently exploring these topics step by step, starting with **LangChain**
 
 ---
 
-## Folder Structure
+## 📂 Folder Structure
 
+```bash
 genai-lab/
-│
 ├── 01_langchain_basics/
-│ ├── 01_intro_langchain.ipynb
-│ ├── 02_prompt_templates.ipynb
-│ ├── 03_llms_and_chains.ipynb
-│ └── notes.md
-│
+│   ├── 01_intro_langchain.ipynb
+│   ├── 02_prompt_templates.ipynb
+│   ├── 03_llms_and_chains.ipynb
+│   └── notes.md
 ├── 02_langgraph_basics/
-│ ├── 01_intro_langgraph.ipynb
-│ ├── 02_state_and_nodes.ipynb
-│ └── notes.md
-│
+│   ├── 01_intro_langgraph.ipynb
+│   ├── 02_state_and_nodes.ipynb
+│   └── notes.md
 ├── 03_rag_pipeline/
-│ ├── 01_text_embedding.ipynb
-│ ├── 02_vector_db_chroma.ipynb
-│ ├── 03_retrieval_pipeline.ipynb
-│ └── notes.md
-│
+│   ├── 01_text_embedding.ipynb
+│   ├── 02_vector_db_chroma.ipynb
+│   ├── 03_retrieval_pipeline.ipynb
+│   └── notes.md
 ├── 04_scaling_to_production/
-│ ├── modular_code/
-│ │ ├── data_loader.py
-│ │ ├── retriever.py
-│ │ ├── generator.py
-│ │ └── pipeline.py
-│ └── notebooks/
-│ ├── 01_end_to_end_pipeline.ipynb
-│ ├── 02_monitoring_and_metrics.ipynb
-│ └── 03_optimizations.ipynb
-│
-├── 05_deployment/
-│ ├── docker/
-│ │ ├── Dockerfile
-│ │ └── docker-compose.yml
-│ ├── ci_cd/
-│ │ ├── github_actions.yml
-│ │ └── testing_scripts/
-│ └── cloud/
-│ ├── aws/
-│ ├── gcp/
-│ └── azure/
-│
-├── 06_observability_and_monitoring/
-│ ├── grafana_setup/
-│ ├── prometheus_config/
-│ └── log_pipeline.md
-│
-└── README.md
+│   ├── modular_code/
+│   │   ├── data_loader.py
+│   │   ├── retriever.py
+│   │   ├── generator.py
+│   │   └── pipeline.py
+│   ├── notebooks/
+│   │   ├── 01_end_to_end_pipeline.ipynb
+│   │   ├── 02_monitoring_and_metrics.ipynb
+│   │   └── 03_optimizations.ipynb
+│   └── 05_deployment/
+│       ├── docker/
+│       │   ├── Dockerfile
+│       │   └── docker-compose.yml
+│       ├── ci_cd/
+│       │   └── github_actions.yml
+│       ├── cloud/
+│       │   ├── aws/
+│       │   ├── gcp/
+│       │   └── azure/
+│       ├── 06_observability_and_monitoring/
+│       │   ├── grafana_setup/
+│       │   ├── prometheus_config/
+│       │   └── log_pipeline.md
+│       └── README.md
+
 ---
 
 ## Tech Stack and Tools
